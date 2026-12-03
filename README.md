@@ -50,6 +50,3 @@ The experiments were implemented in Google Colab using a GPU runtime.
 2. Configure the dataset and Google Drive paths.
 3. Install the required dependencies.
 4. Execute the notebook cells sequentially.
-
-## Author
-MSc Data Science Project – Semantic Segmentation
