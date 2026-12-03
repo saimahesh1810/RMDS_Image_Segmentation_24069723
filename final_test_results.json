@@ -1,0 +1,15 @@
+{
+    "selected_model": "SegFormer MiT-B0 with weighted cross-entropy",
+    "checkpoint_epoch": 13,
+    "test_overall_miou": 0.5299957394599915,
+    "test_foreground_miou": 0.42963075637817383,
+    "test_dice": 0.6478782296180725,
+    "test_pixel_accuracy": 0.936948835849762,
+    "per_class_iou": {
+        "Background": 0.931455671787262,
+        "Person": 0.657468318939209,
+        "Car": 0.6129980683326721,
+        "Chair": 0.1543121635913849,
+        "Clock": 0.2937445044517517
+    }
+}

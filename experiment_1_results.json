@@ -1,0 +1,19 @@
+{
+    "experiment": "SegFormer MiT-B0 baseline",
+    "epochs": 20,
+    "learning_rate": 6e-05,
+    "batch_size": 4,
+    "image_size": 512,
+    "loss": "Standard CrossEntropyLoss",
+    "best_validation_foreground_miou": 0.3612,
+    "final_validation_miou": 0.4682,
+    "final_validation_dice": 0.5651,
+    "final_validation_loss": 0.1976,
+    "per_class_iou": {
+        "background": 0.9384,
+        "person": 0.684,
+        "car": 0.4466,
+        "chair": 0.2719,
+        "clock": 0.0
+    }
+}

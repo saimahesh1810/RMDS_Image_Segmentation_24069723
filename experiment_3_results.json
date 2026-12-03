@@ -1,0 +1,15 @@
+{
+    "experiment": "SegFormer MiT-B0 with weighted loss and augmentation",
+    "best_epoch": 13,
+    "foreground_miou": 0.4122505784034729,
+    "overall_miou": 0.5147858262062073,
+    "dice": 0.6443391442298889,
+    "validation_loss": 0.37485237734822124,
+    "per_class_iou": {
+        "Background": 0.9249268770217896,
+        "Person": 0.6569572687149048,
+        "Car": 0.4663602113723755,
+        "Chair": 0.28404492139816284,
+        "Clock": 0.2416398823261261
+    }
+}

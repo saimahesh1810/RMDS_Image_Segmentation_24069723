@@ -1,0 +1,22 @@
+{
+    "experiment": "SegFormer MiT-B0 with weighted cross-entropy",
+    "best_epoch": 13,
+    "foreground_miou": 0.41590416431427,
+    "overall_miou": 0.5188644528388977,
+    "dice": 0.6465892195701599,
+    "validation_loss": 0.4155060537159443,
+    "per_class_iou": {
+        "Background": 0.9307056665420532,
+        "Person": 0.665784478187561,
+        "Car": 0.48497819900512695,
+        "Chair": 0.26255276799201965,
+        "Clock": 0.2503013014793396
+    },
+    "class_weights": {
+        "Background": 0.12172089517116547,
+        "Person": 0.38941463828086853,
+        "Car": 0.830394983291626,
+        "Chair": 0.9865455031394958,
+        "Clock": 2.671923875808716
+    }
+}
